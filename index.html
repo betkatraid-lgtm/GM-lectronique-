@@ -3,289 +3,209 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RAID AUTO | قطع السيارات والمحركات</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAID PARFUM | متجر العطور</title>
 
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f4f6f8;color:#1b2733}
-:root{--navy:#102338;--red:#c62828;--gray:#687684;--white:#fff}
-header{background:var(--navy);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
-.logo{font-size:27px;font-weight:bold;letter-spacing:1px}
-.logo span{color:#e33}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#ff5555}
-.cart-btn{background:var(--red);border:0;color:white;padding:12px 18px;border-radius:5px;cursor:pointer}
-.hero{background:linear-gradient(110deg,#102338,#263f56);color:white;padding:65px 7%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
-.hero h1{font-size:38px;line-height:1.6;margin:0}
-.hero p{color:#d2dce5;line-height:2}
-.hero img{width:100%;height:330px;object-fit:cover;border-radius:8px}
-.btn{display:inline-block;background:var(--red);color:white;padding:14px 24px;border-radius:5px;text-decoration:none;border:0;cursor:pointer}
-.section{padding:45px 6%}
-.heading{text-align:center;margin-bottom:30px}
-.heading h2{color:var(--navy);font-size:27px}
-.heading p{color:var(--gray)}
-.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.category{background:white;border-radius:8px;overflow:hidden;box-shadow:0 3px 15px #0000000d}
-.category img{width:100%;height:210px;object-fit:cover}
-.category div{padding:20px}
-.category h3{margin:0;color:var(--navy)}
-.category p{color:var(--gray);line-height:1.8}
-.toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:25px}
-.toolbar input{padding:13px;border:1px solid #ddd;border-radius:5px;flex:1;min-width:200px}
-.toolbar select{padding:12px;border:1px solid #ddd;border-radius:5px;background:white}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.product{background:white;border-radius:8px;overflow:hidden;border:1px solid #e8ebee;transition:.2s}
-.product:hover{transform:translateY(-3px);box-shadow:0 7px 20px #00000010}
-.product img{width:100%;height:240px;object-fit:cover}
-.product-body{padding:18px}
-.product h3{margin:0 0 12px;color:var(--navy)}
-.product p{color:var(--gray);line-height:1.8;font-size:14px}
-.price{font-weight:bold;color:var(--red);margin:15px 0}
-.product button{width:100%;padding:13px;background:var(--navy);color:white;border:0;border-radius:5px;cursor:pointer}
-.product button:hover{background:var(--red)}
-.features{background:white;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:35px 6%}
-.feature{text-align:center;padding:15px}
-.feature h3{color:var(--navy)}
-.feature p{color:var(--gray);line-height:1.8}
-footer{background:#0b1928;color:white;padding:40px 6%}
-footer p{color:#c6d0d9;line-height:1.8}
-.modal{display:none;position:fixed;inset:0;background:#0009;z-index:99;justify-content:center;align-items:center;padding:15px}
-.modal.active{display:flex}
-.modal-box{background:white;width:100%;max-width:500px;padding:25px;border-radius:9px;max-height:90vh;overflow:auto}
-.modal-box input,.modal-box textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:5px;font-family:inherit}
-.modal-box textarea{height:100px}
-.modal-box button{width:100%;padding:13px;margin-top:10px;border:0;border-radius:5px;cursor:pointer}
-.send{background:var(--red);color:white}
-.close{background:#e8edf1}
-.cart-items{line-height:2}
-@media(max-width:800px){
-.hero{grid-template-columns:1fr}
-.hero h1{font-size:30px}
-.hero img{height:240px}
-.products{grid-template-columns:repeat(2,1fr)}
-.categories{grid-template-columns:1fr 1fr}
-.features{grid-template-columns:1fr}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#fffaf7;color:#3b3033}
+.announcement{background:#86556c;color:#fff;padding:12px;text-align:center;font-size:14px}
+header{text-align:center;padding:25px;background:white}
+.logo{font-size:30px;font-weight:bold;letter-spacing:3px;color:#965f79}
+header p{margin-top:8px;color:#8b777f}
+nav{background:#f3e7ec;padding:13px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#75475d;font-size:14px}
+.hero{background:linear-gradient(135deg,#f2dfe7,#fff8f2);text-align:center;padding:55px 20px}
+.hero h1{color:#87536c;font-size:30px;margin-bottom:15px}
+.hero p{line-height:2;color:#735d65}
+.btn{display:inline-block;margin-top:20px;background:#915770;color:white;padding:13px 25px;border:0;border-radius:6px;cursor:pointer}
+.section{padding:35px 15px}
+.title{text-align:center;color:#905671;margin-bottom:25px}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:1100px;margin:auto}
+.card{background:white;border:1px solid #eee1e7;padding:12px;border-radius:12px;text-align:center}
+.card img{width:100%;height:210px;object-fit:cover;border-radius:8px}
+.card h3{font-size:16px;margin:12px 0}
+.price{color:#945a72;font-weight:bold;margin:10px 0}
+.card button{width:100%;padding:11px;background:#925770;color:white;border:0;border-radius:5px}
+.cart,.order{max-width:700px;margin:25px auto;background:white;border:1px solid #eadde3;border-radius:12px;padding:20px}
+.cart h2,.order h2{color:#925770;margin-bottom:15px}
+.cartline{padding:10px 0;border-bottom:1px solid #eee}
+.total{padding-top:15px;font-weight:bold;color:#925770}
+.order input,.order textarea,.order select{
+width:100%;padding:13px;margin:8px 0;border:1px solid #e4d4dc;border-radius:6px;font-size:15px
 }
-@media(max-width:550px){
-header{justify-content:center}
-nav{justify-content:center}
-.products,.categories{grid-template-columns:1fr}
-.hero{padding:35px 6%}
-.hero h1{font-size:27px}
-.product img{height:230px}
-}
+.order button{width:100%;padding:15px;border:0;border-radius:7px;background:#20a45b;color:white;font-size:17px;cursor:pointer}
+footer{background:#684353;color:white;text-align:center;padding:25px;line-height:2}
+@media(min-width:700px){.products{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 
 <body>
 
+<div class="announcement">
+✨ RAID PARFUM | عروض خاصة على العطور النسائية | مرحبًا بكِ ✨
+</div>
+
 <header>
-<div class="logo">RAID <span>AUTO</span></div>
+<div class="logo">RAID PARFUM</div>
+<p>عالم الأنوثة والعطور الفاخرة</p>
+</header>
 
 <nav>
 <a href="#home">الرئيسية</a>
-<a href="#categories">الأقسام</a>
-<a href="#products">المنتجات</a>
-<a href="#contact">اتصل بنا</a>
+<a href="#products">العطور</a>
+<a href="#cart">سلة المشتريات</a>
+<a href="#order">طلب المنتج</a>
 </nav>
 
-<button class="cart-btn" onclick="showCart()">🛒 سلة الطلبات <span id="count">0</span></button>
-</header>
-
 <section class="hero" id="home">
-<div>
-<h1>RAID AUTO<br>المحركات وقطع غيار السيارات</h1>
-<p>منصة متخصصة في عرض محركات السيارات وقطع الغيار، تتيح للعملاء استعراض المنتجات وإرسال طلبات الاستفسار عن الأسعار والتوفر والمواصفات.</p>
-<a href="#products" class="btn">استعرض الكتالوج</a>
-</div>
-
-<img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1000&q=85" alt="قطع السيارات">
-</section>
-
-<section class="section" id="categories">
-<div class="heading">
-<h2>الأقسام الرئيسية</h2>
-<p>تصفح المنتجات حسب التصنيف</p>
-</div>
-
-<div class="categories">
-<div class="category">
-<img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="محركات">
-<div><h3>محركات السيارات</h3><p>محركات ومجموعات ميكانيكية متنوعة.</p></div>
-</div>
-
-<div class="category">
-<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=80" alt="قطع غيار">
-<div><h3>قطع الغيار</h3><p>مكونات وقطع السيارات حسب الطلب.</p></div>
-</div>
-
-<div class="category">
-<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="السيارات">
-<div><h3>مستلزمات السيارات</h3><p>استفسارات حول قطع ومستلزمات المركبات.</p></div>
-</div>
-</div>
+<h1>اختاري عطركِ... واكتشفي أناقتكِ</h1>
+<p>مجموعة مميزة من العطور النسائية<br>لمسة من الجمال في كل يوم</p>
+<button class="btn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+تسوقي الآن
+</button>
 </section>
 
 <section class="section" id="products">
-<div class="heading">
-<h2>كتالوج المنتجات</h2>
-<p>استعرض المنتجات وأرسل طلبك</p>
-</div>
+<h2 class="title">منتجاتنا</h2>
+<div class="products" id="productsContainer"></div>
+</section>
 
-<div class="toolbar">
-<input id="search" placeholder="ابحث عن محرك أو قطعة..." oninput="render()">
-<select id="filter" onchange="render()">
-<option value="all">جميع المنتجات</option>
-<option value="engine">المحركات</option>
-<option value="parts">قطع الغيار</option>
+<section class="cart" id="cart">
+<h2>🛒 سلة المشتريات</h2>
+<div id="cartItems">السلة فارغة</div>
+<div class="total" id="total">المجموع: 0 دج</div>
+</section>
+
+<section class="order" id="order">
+<h2 style="text-align:center">استمارة الطلب</h2>
+
+<form id="orderForm">
+<input id="name" placeholder="الاسم واللقب" required>
+<input id="phone" type="tel" placeholder="رقم الهاتف" required>
+
+<select id="wilaya" required>
+<option value="">اختاري الولاية</option>
+<option>قسنطينة</option><option>الجزائر</option>
+<option>وهران</option><option>سطيف</option>
+<option>عنابة</option><option>باتنة</option>
+<option>سكيكدة</option><option>بجاية</option>
+<option>تيزي وزو</option><option>بسكرة</option>
+<option>أخرى</option>
 </select>
-</div>
 
-<div class="products" id="productsGrid"></div>
+<input id="city" placeholder="البلدية" required>
+<textarea id="address" placeholder="العنوان بالتفصيل" required></textarea>
+<textarea id="notes" placeholder="ملاحظات إضافية (اختياري)"></textarea>
+
+<button type="submit">إرسال الطلب عبر واتساب</button>
+</form>
 </section>
 
-<section class="features">
-<div class="feature">
-<h3>🔩 تنوع المنتجات</h3>
-<p>عرض محركات وقطع مختلفة مع إمكانية الاستفسار عن مواصفاتها.</p>
-</div>
-<div class="feature">
-<h3>📋 طلبات المنتجات</h3>
-<p>إرسال طلب يتضمن المنتج ومعلومات العميل والسيارة.</p>
-</div>
-<div class="feature">
-<h3>📞 التواصل المباشر</h3>
-<p>التواصل لتأكيد السعر والتوفر وتفاصيل الطلب.</p>
-</div>
-</section>
-
-<footer id="contact">
-<h2>RAID AUTO</h2>
-<p>منصة عرض محركات السيارات وقطع الغيار.</p>
-<p>للاستفسار حول المنتجات أو الطلبات، تواصل معنا عبر واتساب.</p>
-<p>© RAID AUTO - جميع الحقوق محفوظة</p>
+<footer>
+<strong>RAID PARFUM</strong>
+<p>الجمال يبدأ من التفاصيل</p>
+<p>© 2026 جميع الحقوق محفوظة</p>
 </footer>
 
-<div class="modal" id="modal">
-<div class="modal-box">
-<h2 id="modalTitle">طلب منتج</h2>
-<div id="cartItems" class="cart-items"></div>
-<input id="customerName" placeholder="الاسم الكامل">
-<input id="customerPhone" placeholder="رقم الهاتف">
-<input id="customerWilaya" placeholder="الولاية">
-<input id="carInfo" placeholder="نوع السيارة / الموديل / سنة الصنع">
-<textarea id="notes" placeholder="تفاصيل إضافية أو رقم القطعة"></textarea>
-<button class="send" onclick="sendWhatsApp()">إرسال الطلب عبر واتساب</button>
-<button class="close" onclick="closeModal()">إغلاق</button>
-</div>
-</div>
-
 <script>
-const WHATSAPP="213000000000"; // ضع رقم واتساب المتجر هنا
+const WHATSAPP="213798171593";
 
 const products=[
-{id:1,name:"محرك سيارة",type:"engine",price:"السعر عند الطلب",
-desc:"محرك سيارة - يرجى الاستفسار عن النوع والمواصفات.",
-img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80"},
-{id:2,name:"مجموعة محرك",type:"engine",price:"السعر عند الطلب",
-desc:"مجموعة محرك مع مكونات ميكانيكية.",
-img:"https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80"},
-{id:3,name:"محرك وملحقات",type:"engine",price:"السعر عند الطلب",
-desc:"محرك وملحقاته - تفاصيل المنتج عند التواصل.",
-img:"https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80"},
-{id:4,name:"قطع ميكانيكية",type:"parts",price:"السعر عند الطلب",
-desc:"قطع ومكونات ميكانيكية للسيارات.",
-img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80"},
-{id:5,name:"مكونات وقطع سيارات",type:"parts",price:"السعر عند الطلب",
-desc:"منتجات متنوعة - يرجى تأكيد التوافق قبل الطلب.",
-img:"https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80"}
+{id:1,name:"Rose Élégance",price:2500,image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80"},
+{id:2,name:"Golden Touch",price:3500,image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80"},
+{id:3,name:"Velvet Bloom",price:2900,image:"https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80"},
+{id:4,name:"Pure Desire",price:3000,image:"https://images.unsplash.com/photo-1595425970377-7e5e6d7b0d1?auto=format&fit=crop&w=600&q=80"}
 ];
 
 let cart=[];
-let selectedProduct=null;
 
-function render(){
-const q=document.getElementById("search").value.toLowerCase();
-const f=document.getElementById("filter").value;
-
-let list=products.filter(p=>
-(f==="all"||p.type===f)&&
-(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q))
-);
-
-document.getElementById("productsGrid").innerHTML=list.map(p=>`
-<div class="product">
-<img src="${p.img}" alt="${p.name}">
-<div class="product-body">
+function renderProducts(){
+document.getElementById("productsContainer").innerHTML=products.map(p=>`
+<div class="card">
+<img src="${p.image}" alt="${p.name}">
 <h3>${p.name}</h3>
-<p>${p.desc}</p>
-<div class="price">${p.price}</div>
-<button onclick="addCart(${p.id})">إضافة إلى سلة الطلبات</button>
-</div>
+<div class="price">${p.price.toLocaleString()} دج</div>
+<button onclick="addToCart(${p.id})">إضافة إلى السلة</button>
 </div>
 `).join("");
 }
 
-function addCart(id){
-cart.push(products.find(p=>p.id===id));
-document.getElementById("count").textContent=cart.length;
-alert("تمت إضافة المنتج إلى سلة الطلبات");
+function addToCart(id){
+const p=products.find(x=>x.id===id);
+const found=cart.find(x=>x.id===id);
+if(found)found.qty++;
+else cart.push({...p,qty:1});
+renderCart();
 }
 
-function showCart(){
-selectedProduct=null;
-document.getElementById("modalTitle").textContent="طلب المنتجات";
-document.getElementById("cartItems").innerHTML=cart.length?
-cart.map(p=>"<div>• "+p.name+"</div>").join(""):"السلة فارغة";
-document.getElementById("modal").classList.add("active");
+function removeFromCart(id){
+cart=cart.filter(x=>x.id!==id);
+renderCart();
 }
 
-function orderOne(id){
-selectedProduct=products.find(p=>p.id===id);
-cart=[];
-document.getElementById("modalTitle").textContent="طلب: "+selectedProduct.name;
-document.getElementById("cartItems").innerHTML="<p>"+selectedProduct.name+"</p>";
-document.getElementById("modal").classList.add("active");
+function renderCart(){
+const box=document.getElementById("cartItems");
+if(!cart.length){
+box.innerHTML="السلة فارغة";
+document.getElementById("total").innerHTML="المجموع: 0 دج";
+return;
+}
+box.innerHTML=cart.map(p=>`
+<div class="cartline">
+${p.name} — ${p.qty} × ${p.price.toLocaleString()} دج
+<button onclick="removeFromCart(${p.id})">حذف</button>
+</div>
+`).join("");
+const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+document.getElementById("total").innerHTML="المجموع: "+total.toLocaleString()+" دج";
 }
 
-function closeModal(){
-document.getElementById("modal").classList.remove("active");
-}
+document.getElementById("orderForm").addEventListener("submit",function(e){
+e.preventDefault();
 
-function sendWhatsApp(){
-let name=document.getElementById("customerName").value.trim();
-let phone=document.getElementById("customerPhone").value.trim();
-let wilaya=document.getElementById("customerWilaya").value.trim();
-let car=document.getElementById("carInfo").value.trim();
-let notes=document.getElementById("notes").value.trim();
-
-if(!name||!phone){
-alert("يرجى إدخال الاسم ورقم الهاتف");
+if(cart.length===0){
+alert("أضيفي منتجًا إلى السلة أولًا");
 return;
 }
 
-let items=selectedProduct?[selectedProduct]:cart;
+const name=document.getElementById("name").value;
+const phone=document.getElementById("phone").value;
+const wilaya=document.getElementById("wilaya").value;
+const city=document.getElementById("city").value;
+const address=document.getElementById("address").value;
+const notes=document.getElementById("notes").value;
 
-if(!items.length){
-alert("السلة فارغة، أضف منتجًا أولاً");
-return;
-}
+const total=cart.reduce((s,p)=>s+p*p.qty,0);
 
-let message=
-"RAID AUTO - طلب جديد\n"+
-"الاسم: "+name+"\n"+
-"الهاتف: "+phone+"\n"+
-"الولاية: "+wilaya+"\n"+
-"السيارة: "+car+"\n"+
-"المنتجات: "+items.map(p=>p.name).join("، ")+"\n"+
-"ملاحظات: "+notes;
+const items=cart.map(p=>
+`${p.name} | الكمية: ${p.qty} | السعر: ${p.price} دج`
+).join("\n");
 
-window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message),"_blank");
-}
+const message=
+`🌸 طلب جديد - RAID PARFUM
 
-render();
+👤 الاسم: ${name}
+📞 الهاتف: ${phone}
+📍 الولاية: ${wilaya}
+🏙️ البلدية: ${city}
+🏠 العنوان: ${address}
+
+🛍️ المنتجات:
+${items}
+
+💰 المجموع: ${total.toLocaleString()} دج
+
+📝 ملاحظات: ${notes || "لا توجد"}
+
+يرجى تأكيد الطلب.`;
+
+const url="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message);
+window.open(url,"_blank");
+});
+
+renderProducts();
+renderCart();
 </script>
 </body>
 </html>
