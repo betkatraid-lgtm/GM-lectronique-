@@ -3,185 +3,277 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Luxury Perfumes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUXURY PERFUMES</title>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
-body{background:#f8f6f2;color:#222}
-.announcement{overflow:hidden;background:#111;color:#d6b46a;padding:13px 0;white-space:nowrap}
-.track{display:flex;width:max-content;animation:scroll 25s linear infinite}
-.track span{padding:0 40px;font-size:14px;font-weight:bold}
-.announcement:hover .track{animation-play-state:paused}
-@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-header{text-align:center;padding:25px;background:#fff}
-header h1{color:#b08d57;letter-spacing:4px}
-header p{margin-top:10px;color:#777}
-nav{text-align:center;background:white;padding:15px}
-nav a{margin:10px;text-decoration:none;color:#333}
-.hero{padding:70px 20px;text-align:center;background:linear-gradient(135deg,#111,#514128);color:white}
-.hero h2{font-size:32px;margin-bottom:15px}
-.hero p{color:#e3d4b5}
-.container{max-width:1100px;margin:auto;padding:30px 15px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.product{background:white;text-align:center;border-radius:12px;overflow:hidden;padding-bottom:20px;box-shadow:0 3px 12px #00000010}
-.product img{width:100%;height:240px;object-fit:cover}
-.product h3{margin:15px}
-.product p{color:#b08d57;font-weight:bold;margin-bottom:15px}
-button{background:#171717;color:#d6b46a;border:0;padding:12px 20px;border-radius:5px;cursor:pointer}
-button:hover{background:#403321}
-#cart{background:#eee7da;padding:20px;border-radius:10px;margin:25px 0}
-.order{background:white;padding:25px;border-radius:10px;margin-top:35px}
-input,textarea{width:100%;padding:13px;margin:10px 0;border:1px solid #ddd;border-radius:5px}
-footer{text-align:center;background:#171717;color:#d6b46a;padding:25px;margin-top:40px}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5f1;color:#222;font-family:Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit}
+.topbar{background:#111;color:#d6b46a;overflow:hidden;padding:12px 0;white-space:nowrap}
+.marquee{display:flex;width:max-content;animation:move 25s linear infinite}
+.marquee span{padding:0 35px;font-weight:bold}
+@keyframes move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header{background:white;padding:24px;text-align:center}
+.logo{color:#b18a48;font-size:27px;letter-spacing:4px;font-weight:bold}
+header p{color:#777;margin:8px}
+nav{display:flex;justify-content:center;gap:25px;padding:15px;background:#fff;border-top:1px solid #eee}
+nav a:hover{color:#b18a48}
+.hero{background:linear-gradient(120deg,#101010,#514128);color:white;padding:65px 20px;text-align:center}
+.hero h2{font-size:34px;margin-bottom:12px}
+.hero p{color:#dfd1b2;line-height:1.8}
+.gold{color:#d6b46a}
+.container{max-width:1100px;margin:auto;padding:25px 15px}
+.section-title{text-align:center;margin:15px 0 25px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.tools input,.tools select{padding:12px;border:1px solid #ddd;border-radius:8px;background:white;flex:1;min-width:150px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 15px #00000008;padding-bottom:18px}
+.card img{width:100%;height:230px;object-fit:cover;background:#eee}
+.card h3{text-align:center;margin:15px 10px 8px}
+.card .price{text-align:center;color:#b08d57;font-weight:bold;margin-bottom:12px}
+.card button{display:block;margin:auto;background:#171717;color:#d6b46a;padding:11px 20px;border:0;border-radius:5px}
+.card button:hover,.checkout button:hover{background:#423520}
+.cart{background:#eee8dd;border-radius:12px;padding:20px;margin:30px 0}
+.cart-row{padding:10px 0;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.qty button{border:0;background:#222;color:#d6b46a;padding:5px 10px;border-radius:4px;margin:2px}
+.remove{background:#8b2727!important;color:white!important}
+.checkout{background:white;padding:22px;border-radius:12px;margin-top:25px}
+.checkout input,.checkout textarea,.checkout select{width:100%;padding:13px;border:1px solid #ddd;border-radius:7px;margin:8px 0;font-size:15px}
+.checkout button,.admin-btn{background:#171717;color:#d6b46a;border:0;padding:14px;border-radius:7px;width:100%;margin-top:10px}
+.notice{text-align:center;color:#777;font-size:13px;margin-top:12px}
+footer{text-align:center;background:#111;color:#d6b46a;padding:25px;margin-top:35px}
+@media(max-width:600px){
+.logo{font-size:22px}
+.hero h2{font-size:27px}
+nav{gap:14px;font-size:14px}
+.card img{height:200px}
+}
 </style>
 </head>
 
 <body>
 
-<div class="announcement">
-<div class="track">
-<span>✨ مرحباً بكم في متجرنا ✨</span>
+<div class="topbar">
+<div class="marquee">
+<span>✨ مرحباً بكم في LUXURY PERFUMES ✨</span>
 <span>💎 اكتشفي أجمل العطور</span>
-<span>🎁 عروض خاصة ومميزة</span>
-<span>🚚 التوصيل متوفر</span>
-<span>✨ مرحباً بكم في متجرنا ✨</span>
+<span>🎁 عروض مميزة بانتظارك</span>
+<span>🚚 توصيل متوفر</span>
+<span>✨ مرحباً بكم في LUXURY PERFUMES ✨</span>
 <span>💎 اكتشفي أجمل العطور</span>
-<span>🎁 عروض خاصة ومميزة</span>
-<span>🚚 التوصيل متوفر</span>
+<span>🎁 عروض مميزة بانتظارك</span>
+<span>🚚 توصيل متوفر</span>
 </div>
 </div>
 
 <header>
-<h1>LUXURY PERFUMES</h1>
+<div class="logo">LUXURY PERFUMES</div>
 <p>أناقتك تبدأ من عطرك</p>
 </header>
 
 <nav>
 <a href="#home">الرئيسية</a>
 <a href="#products">العطور</a>
-<a href="#order">الطلب</a>
+<a href="#cart">السلة 🛒</a>
 </nav>
 
 <section class="hero" id="home">
-<h2>عالم من الفخامة</h2>
-<p>اكتشفي مجموعة عطور مميزة تجمع بين الأناقة والجمال</p>
+<h2>عالم من <span class="gold">الفخامة</span></h2>
+<p>اختاري عطرك المميز، واجعلي حضورك لا يُنسى</p>
+<p class="gold">جمال • أناقة • تميز</p>
 </section>
 
-<div class="container" id="products">
-<h2 style="text-align:center;margin-bottom:25px">✨ مجموعتنا ✨</h2>
+<main class="container" id="products">
 
-<div id="cart">
-<h3>🛒 سلة المشتريات</h3>
+<h2 class="section-title">✦ مجموعتنا ✦</h2>
+
+<div class="tools">
+<input id="search" placeholder="🔎 ابحث عن عطر..." oninput="renderProducts()">
+<select id="category" onchange="renderProducts()">
+<option value="all">جميع العطور</option>
+<option value="نسائي">عطور نسائية</option>
+<option value="رجالي">عطور رجالية</option>
+<option value="مشترك">عطور مشتركة</option>
+</select>
+</div>
+
+<div class="products" id="productsList"></div>
+
+<section class="cart" id="cart">
+<h2>🛒 سلة مشترياتك</h2>
 <div id="cartItems">السلة فارغة</div>
-<p id="total" style="margin:15px 0">المجموع: 0 دج</p>
-<button onclick="clearCart()">إفراغ السلة</button>
-</div>
-
-<div class="products">
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80">
-<h3>عطر الأناقة</h3><p>4500 دج</p>
-<button onclick="add('عطر الأناقة',4500)">إضافة للسلة</button>
-</div>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1594035910387-fea47794261?auto=format&fit=crop&w=600&q=80">
-<h3>عطر الورود</h3><p>5200 دج</p>
-<button onclick="add('عطر الورود',5200)">إضافة للسلة</button>
-</div>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80">
-<h3>عطر الفخامة</h3><p>6000 دج</p>
-<button onclick="add('عطر الفخامة',6000)">إضافة للسلة</button>
-</div>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1595425970377-4e9e3c6e6d8?auto=format&fit=crop&w=600&q=80">
-<h3>عطر الجمال</h3><p>3900 دج</p>
-<button onclick="add('عطر الجمال',3900)">إضافة للسلة</button>
-</div>
-
-</div>
-
-<section class="order" id="order">
-<h2>📦 إتمام الطلب</h2>
-<form onsubmit="sendOrder(event)">
-<input id="name" placeholder="الاسم الكامل" required>
-<input id="phone" placeholder="رقم الهاتف" required>
-<input id="address" placeholder="الولاية والبلدية والعنوان" required>
-<textarea id="notes" placeholder="ملاحظات إضافية"></textarea>
-<button type="submit">تأكيد الطلب</button>
-</form>
+<h3 id="total">المجموع: 0 دج</h3>
+<button onclick="clearCart()" style="background:#333;color:white;padding:10px;border:0;border-radius:5px">إفراغ السلة</button>
 </section>
-</div>
+
+<section class="checkout" id="order">
+<h2>📦 معلومات التوصيل</h2>
+<form id="orderForm" onsubmit="sendOrder(event)">
+<input id="customerName" placeholder="الاسم الكامل" required>
+<input id="customerPhone" type="tel" placeholder="رقم الهاتف" required>
+
+<select id="wilaya" required>
+<option value="">اختر الولاية</option>
+<option>قسنطينة</option>
+<option>الجزائر</option>
+<option>وهران</option>
+<option>سطيف</option>
+<option>عنابة</option>
+<option>باتنة</option>
+<option>ميلـة</option>
+<option>جيجل</option>
+<option>سكيكدة</option>
+<option>باقي الولايات</option>
+</select>
+
+<input id="city" placeholder="البلدية" required>
+<textarea id="address" placeholder="العنوان بالتفصيل" rows="3" required></textarea>
+<textarea id="notes" placeholder="ملاحظات إضافية (اختياري)" rows="2"></textarea>
+
+<button type="submit">تأكيد الطلب عبر واتساب 📲</button>
+</form>
+<p class="notice">الدفع عند الاستلام COD</p>
+</section>
+
+</main>
 
 <footer>
-<p>LUXURY PERFUMES © 2026</p>
+<h3>LUXURY PERFUMES</h3>
 <p>الجمال يبدأ من التفاصيل ✨</p>
+<p>© 2026 جميع الحقوق محفوظة</p>
 </footer>
 
 <script>
-let cart=[];
+const WHATSAPP = "213798171593";
 
-function add(name,price){
-cart.push({name,price});
-update();
+const products = [
+{id:1,name:"عطر الأناقة",price:4500,category:"نسائي",image:"https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80"},
+{id:2,name:"عطر الورود",price:5200,category:"نسائي",image:"https://images.unsplash.com/photo-1594035910387-fea47794261?auto=format&fit=crop&w=700&q=80"},
+{id:3,name:"عطر الفخامة",price:6000,category:"رجالي",image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80"},
+{id:4,name:"عطر الجمال",price:3900,category:"نسائي",image:"https://images.unsplash.com/photo-1595425970377-4e9e3c6e6d8?auto=format&fit=crop&w=700&q=80"},
+{id:5,name:"عطر التميز",price:5500,category:"مشترك",image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80"},
+{id:6,name:"عطر الهدوء",price:4800,category:"مشترك",image:"https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80"}
+];
+
+let cart = [];
+
+function renderProducts(){
+const search=document.getElementById("search").value.trim().toLowerCase();
+const category=document.getElementById("category").value;
+
+const filtered=products.filter(p=>
+p.name.toLowerCase().includes(search) &&
+(category==="all" || p.category===category)
+);
+
+document.getElementById("productsList").innerHTML=filtered.map(p=>`
+<div class="card">
+<img src="${p.image}" alt="${p.name}" loading="lazy">
+<h3>${p.name}</h3>
+<div class="price">${p.price.toLocaleString("ar-DZ")} دج</div>
+<button onclick="addToCart(${p.id})">أضف إلى السلة 🛒</button>
+</div>
+`).join("");
 }
 
-function update(){
-let list=document.getElementById("cartItems");
-let total=document.getElementById("total");
+function addToCart(id){
+const p=products.find(x=>x.id===id);
+const existing=cart.find(x=>x.id===id);
+if(existing){existing.qty++;}
+else{cart.push({...p,qty:1});}
+renderCart();
+}
 
+function renderCart(){
+const el=document.getElementById("cartItems");
 if(cart.length===0){
-list.innerHTML="السلة فارغة";
-total.innerHTML="المجموع: 0 دج";
+el.innerHTML="السلة فارغة";
+document.getElementById("total").innerText="المجموع: 0 دج";
 return;
 }
 
-list.innerHTML=cart.map((p,i)=>
-`${i+1}. ${p.name} — ${p.price} دج`
-).join("<br>");
+el.innerHTML=cart.map(p=>`
+<div class="cart-row">
+<div>${p.name} — ${p.price.toLocaleString("ar-DZ")} دج</div>
+<div class="qty">
+<button onclick="changeQty(${p.id},-1)">−</button>
+<strong>${p.qty}</strong>
+<button onclick="changeQty(${p.id},1)">+</button>
+<button class="remove" onclick="removeItem(${p.id})">حذف</button>
+</div>
+</div>
+`).join("");
 
-let sum=cart.reduce((s,p)=>s+p.price,0);
-total.innerHTML="المجموع: "+sum.toLocaleString("ar-DZ")+" دج";
+const sum=cart.reduce((s,p)=>s+p.price*p.qty,0);
+document.getElementById("total").innerText="المجموع: "+sum.toLocaleString("ar-DZ")+" دج";
+}
+
+function changeQty(id,delta){
+const p=cart.find(x=>x.id===id);
+if(!p)return;
+p.qty+=delta;
+if(p.qty<=0)removeItem(id);
+else renderCart();
+}
+
+function removeItem(id){
+cart=cart.filter(p=>p.id!==id);
+renderCart();
 }
 
 function clearCart(){
 cart=[];
-update();
+renderCart();
 }
 
 function sendOrder(e){
 e.preventDefault();
 
 if(cart.length===0){
-alert("أضف منتجاً إلى السلة أولاً");
+alert("السلة فارغة، أضف عطرًا أولاً.");
 return;
 }
 
-let name=document.getElementById("name").value;
-let phone=document.getElementById("phone").value;
-let address=document.getElementById("address").value;
-let notes=document.getElementById("notes").value;
-let sum=cart.reduce((s,p)=>s+p.price,0);
+const name=document.getElementById("customerName").value.trim();
+const phone=document.getElementById("customerPhone").value.trim();
+const wilaya=document.getElementById("wilaya").value;
+const city=document.getElementById("city").value.trim();
+const address=document.getElementById("address").value.trim();
+const notes=document.getElementById("notes").value.trim();
 
-let products=cart.map(p=>p.name+" - "+p.price+" دج).join("\n");
+const total=cart.reduce((s,p)=>s+p*p.qty,0);
 
-let message=
-"طلب جديد\n"+
-"الاسم: "+name+"\n"+
-"الهاتف: "+phone+"\n"+
-"العنوان: "+address+"\n"+
-"المنتجات:\n"+products+"\n"+
-"المجموع: "+sum+" دج\n"+
-"ملاحظات: "+notes;
+let items=cart.map(p=>
+`• ${p.name} × ${p.qty} = ${(p.price*p.qty).toLocaleString("ar-DZ")} دج`
+).join("\n");
 
-alert(message);
+const message=
+`🛍️ طلب جديد - LUXURY PERFUMES
+
+👤 الاسم: ${name}
+📞 الهاتف: ${phone}
+📍 الولاية: ${wilaya}
+🏙️ البلدية: ${city}
+🏠 العنوان: ${address}
+
+🛒 المنتجات:
+${items}
+
+💰 المجموع: ${total.toLocaleString("ar-DZ")} دج
+💳 الدفع: عند الاستلام COD
+
+📝 ملاحظات: ${notes || "لا توجد"}
+
+شكراً لطلبكم 🤍`;
+
+const url="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message);
+window.open(url,"_blank");
 }
-</script>
 
+renderProducts();
+renderCart();
+</script>
 </body>
 </html>
