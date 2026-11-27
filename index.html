@@ -1,211 +1,49 @@
-
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAID PARFUM | متجر العطور</title>
+<div class="announcement">
+  <div class="announcement-track">
+    <span>✨ مرحباً بكم في متجرنا ✨</span>
+    <span>💎 اكتشفي أجمل العطور النسائية</span>
+    <span>🎁 عروض خاصة لفترة محدودة</span>
+    <span>🚚 التوصيل متوفر لجميع الولايات</span>
+    <span>✨ مرحباً بكم في متجرنا ✨</span>
+    <span>💎 اكتشفي أجمل العطور النسائية</span>
+    <span>🎁 عروض خاصة لفترة محدودة</span>
+    <span>🚚 التوصيل متوفر لجميع الولايات</span>
+  </div>
+</div>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#fffaf7;color:#3b3033}
-.announcement{background:#86556c;color:#fff;padding:12px;text-align:center;font-size:14px}
-header{text-align:center;padding:25px;background:white}
-.logo{font-size:30px;font-weight:bold;letter-spacing:3px;color:#965f79}
-header p{margin-top:8px;color:#8b777f}
-nav{background:#f3e7ec;padding:13px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
-nav a{text-decoration:none;color:#75475d;font-size:14px}
-.hero{background:linear-gradient(135deg,#f2dfe7,#fff8f2);text-align:center;padding:55px 20px}
-.hero h1{color:#87536c;font-size:30px;margin-bottom:15px}
-.hero p{line-height:2;color:#735d65}
-.btn{display:inline-block;margin-top:20px;background:#915770;color:white;padding:13px 25px;border:0;border-radius:6px;cursor:pointer}
-.section{padding:35px 15px}
-.title{text-align:center;color:#905671;margin-bottom:25px}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:1100px;margin:auto}
-.card{background:white;border:1px solid #eee1e7;padding:12px;border-radius:12px;text-align:center}
-.card img{width:100%;height:210px;object-fit:cover;border-radius:8px}
-.card h3{font-size:16px;margin:12px 0}
-.price{color:#945a72;font-weight:bold;margin:10px 0}
-.card button{width:100%;padding:11px;background:#925770;color:white;border:0;border-radius:5px}
-.cart,.order{max-width:700px;margin:25px auto;background:white;border:1px solid #eadde3;border-radius:12px;padding:20px}
-.cart h2,.order h2{color:#925770;margin-bottom:15px}
-.cartline{padding:10px 0;border-bottom:1px solid #eee}
-.total{padding-top:15px;font-weight:bold;color:#925770}
-.order input,.order textarea,.order select{
-width:100%;padding:13px;margin:8px 0;border:1px solid #e4d4dc;border-radius:6px;font-size:15px
+.announcement {
+    width: 100%;
+    overflow: hidden;
+    background: #111;
+    color: #d6b46a;
+    padding: 13px 0;
+    white-space: nowrap;
+    border-bottom: 1px solid #b08d57;
 }
-.order button{width:100%;padding:15px;border:0;border-radius:7px;background:#20a45b;color:white;font-size:17px;cursor:pointer}
-footer{background:#684353;color:white;text-align:center;padding:25px;line-height:2}
-@media(min-width:700px){.products{grid-template-columns:repeat(4,1fr)}}
+
+.announcement-track {
+    display: flex;
+    width: max-content;
+    animation: moveText 25s linear infinite;
+}
+
+.announcement-track span {
+    padding: 0 45px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.announcement:hover .announcement-track {
+    animation-play-state: paused;
+}
+
+@keyframes moveText {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
 </style>
-</head>
-
-<body>
-
-<div class="announcement">
-✨ RAID PARFUM | عروض خاصة على العطور النسائية | مرحبًا بكِ ✨
-</div>
-
-<header>
-<div class="logo">RAID PARFUM</div>
-<p>عالم الأنوثة والعطور الفاخرة</p>
-</header>
-
-<nav>
-<a href="#home">الرئيسية</a>
-<a href="#products">العطور</a>
-<a href="#cart">سلة المشتريات</a>
-<a href="#order">طلب المنتج</a>
-</nav>
-
-<section class="hero" id="home">
-<h1>اختاري عطركِ... واكتشفي أناقتكِ</h1>
-<p>مجموعة مميزة من العطور النسائية<br>لمسة من الجمال في كل يوم</p>
-<button class="btn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
-تسوقي الآن
-</button>
-</section>
-
-<section class="section" id="products">
-<h2 class="title">منتجاتنا</h2>
-<div class="products" id="productsContainer"></div>
-</section>
-
-<section class="cart" id="cart">
-<h2>🛒 سلة المشتريات</h2>
-<div id="cartItems">السلة فارغة</div>
-<div class="total" id="total">المجموع: 0 دج</div>
-</section>
-
-<section class="order" id="order">
-<h2 style="text-align:center">استمارة الطلب</h2>
-
-<form id="orderForm">
-<input id="name" placeholder="الاسم واللقب" required>
-<input id="phone" type="tel" placeholder="رقم الهاتف" required>
-
-<select id="wilaya" required>
-<option value="">اختاري الولاية</option>
-<option>قسنطينة</option><option>الجزائر</option>
-<option>وهران</option><option>سطيف</option>
-<option>عنابة</option><option>باتنة</option>
-<option>سكيكدة</option><option>بجاية</option>
-<option>تيزي وزو</option><option>بسكرة</option>
-<option>أخرى</option>
-</select>
-
-<input id="city" placeholder="البلدية" required>
-<textarea id="address" placeholder="العنوان بالتفصيل" required></textarea>
-<textarea id="notes" placeholder="ملاحظات إضافية (اختياري)"></textarea>
-
-<button type="submit">إرسال الطلب عبر واتساب</button>
-</form>
-</section>
-
-<footer>
-<strong>RAID PARFUM</strong>
-<p>الجمال يبدأ من التفاصيل</p>
-<p>© 2026 جميع الحقوق محفوظة</p>
-</footer>
-
-<script>
-const WHATSAPP="213798171593";
-
-const products=[
-{id:1,name:"Rose Élégance",price:2500,image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80"},
-{id:2,name:"Golden Touch",price:3500,image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80"},
-{id:3,name:"Velvet Bloom",price:2900,image:"https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80"},
-{id:4,name:"Pure Desire",price:3000,image:"https://images.unsplash.com/photo-1595425970377-7e5e6d7b0d1?auto=format&fit=crop&w=600&q=80"}
-];
-
-let cart=[];
-
-function renderProducts(){
-document.getElementById("productsContainer").innerHTML=products.map(p=>`
-<div class="card">
-<img src="${p.image}" alt="${p.name}">
-<h3>${p.name}</h3>
-<div class="price">${p.price.toLocaleString()} دج</div>
-<button onclick="addToCart(${p.id})">إضافة إلى السلة</button>
-</div>
-`).join("");
-}
-
-function addToCart(id){
-const p=products.find(x=>x.id===id);
-const found=cart.find(x=>x.id===id);
-if(found)found.qty++;
-else cart.push({...p,qty:1});
-renderCart();
-}
-
-function removeFromCart(id){
-cart=cart.filter(x=>x.id!==id);
-renderCart();
-}
-
-function renderCart(){
-const box=document.getElementById("cartItems");
-if(!cart.length){
-box.innerHTML="السلة فارغة";
-document.getElementById("total").innerHTML="المجموع: 0 دج";
-return;
-}
-box.innerHTML=cart.map(p=>`
-<div class="cartline">
-${p.name} — ${p.qty} × ${p.price.toLocaleString()} دج
-<button onclick="removeFromCart(${p.id})">حذف</button>
-</div>
-`).join("");
-const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
-document.getElementById("total").innerHTML="المجموع: "+total.toLocaleString()+" دج";
-}
-
-document.getElementById("orderForm").addEventListener("submit",function(e){
-e.preventDefault();
-
-if(cart.length===0){
-alert("أضيفي منتجًا إلى السلة أولًا");
-return;
-}
-
-const name=document.getElementById("name").value;
-const phone=document.getElementById("phone").value;
-const wilaya=document.getElementById("wilaya").value;
-const city=document.getElementById("city").value;
-const address=document.getElementById("address").value;
-const notes=document.getElementById("notes").value;
-
-const total=cart.reduce((s,p)=>s+p*p.qty,0);
-
-const items=cart.map(p=>
-`${p.name} | الكمية: ${p.qty} | السعر: ${p.price} دج`
-).join("\n");
-
-const message=
-`🌸 طلب جديد - RAID PARFUM
-
-👤 الاسم: ${name}
-📞 الهاتف: ${phone}
-📍 الولاية: ${wilaya}
-🏙️ البلدية: ${city}
-🏠 العنوان: ${address}
-
-🛍️ المنتجات:
-${items}
-
-💰 المجموع: ${total.toLocaleString()} دج
-
-📝 ملاحظات: ${notes || "لا توجد"}
-
-يرجى تأكيد الطلب.`;
-
-const url="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message);
-window.open(url,"_blank");
-});
-
-renderProducts();
-renderCart();
-</script>
-</body>
-</html>
